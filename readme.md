@@ -10,6 +10,7 @@ Curated list of awesome resources and links about Software Analytics.
 > Software analytics is analytics on software data for managers and software engineers with the aim of empowering software development individuals and teams to gain and share insight from their data to make better decisions. 
 >
 > -- <cite>Tim Menzies, Thomas Zimmermann</cite>
+* [WareRushAI](https://warerushai.com) - API-first European e-commerce ERP & analytics workspace with a zero-clutter auto-save UI, POS/3PL orchestration, guided BaseLinker/Stocky migration, and flat 0% GMV commission.
 
 ## Contents
 
